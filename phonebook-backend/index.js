@@ -7,6 +7,7 @@ morgan.token('body', (req, res) => {
 });
 
 app.use(express.json());
+app.use(express.static('dist'));
 
 app.use(morgan(':method :url :status :response-time ms :body'))
 
@@ -33,9 +34,6 @@ let persons = [
     }
 ]
 
-app.get('/', (req, res) => {
-    res.send('Hello World');
-});
 
 app.listen(3001, () => {
     console.log('Server is running on port 3001');

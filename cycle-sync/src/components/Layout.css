@@ -1,0 +1,14 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layout-content {
+  flex: 1;
+  padding: 1rem;
+  padding-bottom: 5rem; /* Space for fixed navigation */
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+}

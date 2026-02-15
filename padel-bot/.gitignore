@@ -1,0 +1,5 @@
+.wwebjs_auth/
+.env
+.cooldown
+node_modules/
+dist/

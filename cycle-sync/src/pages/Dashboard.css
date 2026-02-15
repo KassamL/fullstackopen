@@ -1,0 +1,38 @@
+.dashboard-page h1 {
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dashboard-empty {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+}
+
+.dashboard-empty p {
+  margin: 0 0 1rem 0;
+  color: var(--color-text-muted);
+}
+
+.dashboard-cta {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.dashboard-cta:hover {
+  background-color: var(--color-primary-light);
+  text-decoration: none;
+}

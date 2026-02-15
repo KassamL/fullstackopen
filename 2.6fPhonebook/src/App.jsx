@@ -3,12 +3,15 @@ import Filter from './components/Filter'
 import PersonForm from './components/PersonForm'
 import Persons from './components/Persons'
 import personService from './services/persons'
+import Notification from './components/Notifications'
+
 
 const App = () => {
   const [persons, setPersons] = useState([])
   const [newName, setNewName] = useState('')
   const [newNumber, setNewNumber] = useState('')
   const [search, setSearch] = useState('')
+  const [notification, setNotification] = useState(null)
 
   useEffect(() => {
     personService
@@ -38,7 +41,18 @@ const App = () => {
           setPersons(persons.map(person => person.id === returnedPerson.id ? returnedPerson : person))
           setNewName('')
           setNewNumber('')
-        })}
+          setNotification({message:`Updated ${newName}`, type: 'success'})
+          setTimeout(() => {
+            setNotification(null)
+          }, 5000)
+        })
+        .catch(() => {
+          setNotification({message: `${newName} was already added to the phonebook`, type: 'error'})
+          setTimeout(() => {
+            setNotification(null)
+          }, 5000)
+          })
+        }
       return
     }
 
@@ -50,6 +64,17 @@ const App = () => {
         setPersons(persons.concat(returnedPerson))
         setNewName('')
         setNewNumber('')
+        
+        setNotification({message: `Added ${newName}`, type: 'success'})
+        setTimeout(() => {
+          setNotification(null)
+        }, 5000)
+      })
+      .catch(error => {
+        setNotification({message: `Error! ${error.response.data.error}`, type: 'error'})
+        setTimeout(() => {
+          setNotification(null)
+        }, 5000)
       })
   }
 
@@ -59,7 +84,19 @@ const App = () => {
         .remove(id)
         .then(() => {
           setPersons(persons.filter(person => person.id !== id))
+          setNotification({message: `Deleted ${name}`, type: 'success'})
+          setTimeout(() => {
+            setNotification(null)
+          }, 5000)
         })
+        .catch(() => {
+          setNotification({message: `${name} has already been removed from the server`, type: 'error'})
+          setPersons(persons.filter(p => p.id !== id))
+          setTimeout(() => {
+            setNotification(null)
+          }, 5000)
+        })
+      
     }
   }
 
@@ -67,6 +104,7 @@ const App = () => {
   return (
     <div>
       <h2>Phonebook</h2>
+      <Notification message={notification} />
 
       <Filter search={search} onSearchChange={handleSearch} />
 

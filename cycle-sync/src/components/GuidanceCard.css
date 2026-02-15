@@ -1,0 +1,73 @@
+.guidance-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.guidance-section h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.guidance-section p {
+  margin: 0;
+}
+
+.guidance-section ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.guidance-section li {
+  margin-bottom: 0.25rem;
+}
+
+.guidance-section li:last-child {
+  margin-bottom: 0;
+}
+
+.guidance-alert {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  border-left: 4px solid;
+}
+
+.guidance-alert strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.guidance-alert p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.guidance-alert-pms {
+  background-color: rgba(229, 115, 115, 0.15);
+  border-color: var(--color-menstrual);
+}
+
+.guidance-alert-fertile {
+  background-color: rgba(255, 183, 77, 0.15);
+  border-color: var(--color-ovulation);
+}
+
+.guidance-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.guidance-tag {
+  background-color: var(--color-border);
+  padding: 0.375rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+}

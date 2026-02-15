@@ -1,0 +1,54 @@
+.period-history {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.period-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+}
+
+.period-history-dates {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.period-history-start {
+  font-weight: 500;
+}
+
+.period-history-separator {
+  color: var(--color-text-muted);
+}
+
+.period-history-end {
+  color: var(--color-text-muted);
+}
+
+.period-history-delete {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  background-color: transparent;
+  color: var(--color-menstrual);
+  border: 1px solid var(--color-menstrual);
+}
+
+.period-history-delete:hover {
+  background-color: var(--color-menstrual);
+  color: white;
+}
+
+.period-history-empty {
+  text-align: center;
+  padding: 2rem;
+  color: var(--color-text-muted);
+}

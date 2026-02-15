@@ -1,0 +1,45 @@
+.phase-card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  color: #1a1a1a;
+}
+
+.phase-card-empty {
+  background-color: var(--color-surface);
+  border: 2px dashed var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.phase-card-menstrual {
+  background-color: var(--color-menstrual);
+}
+
+.phase-card-follicular {
+  background-color: var(--color-follicular);
+}
+
+.phase-card-ovulation {
+  background-color: var(--color-ovulation);
+}
+
+.phase-card-luteal {
+  background-color: var(--color-luteal);
+}
+
+.phase-card-title {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.phase-card-day {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.phase-card-subtext {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}

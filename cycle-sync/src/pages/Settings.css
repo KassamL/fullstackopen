@@ -1,0 +1,33 @@
+.settings-page h1 {
+  margin-bottom: 1rem;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.settings-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-form .form-hint {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+.settings-form button[type="submit"] {
+  margin-top: 0.5rem;
+}
+
+.settings-page .success-message {
+  background-color: var(--color-follicular);
+  color: #1a1a1a;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
